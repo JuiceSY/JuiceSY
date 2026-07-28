@@ -26,9 +26,9 @@ Fun Fact: I love baking!
 
 <h2> 🤳 Connect with me:</h2>
 
-[<img align="left" alt="JustinSaldavia | Facebook" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />][facebook]
-[<img align="left" alt="JustinSaldavia | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="JustinSaldavia | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="JustinSaldavia | Facebook" width="22px" src="https://api.iconify.design/simple-icons:facebook.svg?color=white" />][facebook]
+[<img align="left" alt="JustinSaldavia | Instagram" width="22px" src="https://api.iconify.design/simple-icons:instagram.svg?color=white" />][instagram]
+[<img align="left" alt="JustinSaldavia | LinkedIn" width="22px" src="https://api.iconify.design/simple-icons:linkedin.svg?color=white" />][linkedin]
 
 [facebook]: https://www.facebook.com/justin.saldavia
 [linkedin]: https://www.linkedin.com/in/justin-saldavia-037a07363
